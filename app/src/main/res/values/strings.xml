@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">NexusGG Hub</string>
+    <string name="default_channel_name">NEXUS GG</string>
+    <string name="default_channel_tagline">High-FPS PC Builds, Pro Setups &amp; Next-Gen Tech</string>
+    <string name="hero_banner_desc">Gaming and tech studio banner</string>
+    <string name="channel_avatar_desc">Channel profile avatar</string>
+    <string name="edit_avatar_desc">Change channel avatar</string>
+    <string name="customize_channel_desc">Customize channel settings</string>
+    <string name="nav_hub">Hub</string>
+    <string name="nav_support">Support</string>
+    <string name="nav_channels">Channels</string>
+    <string name="nav_videos">Videos</string>
+    <string name="orange_cash_qr_desc">Orange Cash QR Code for scanning and payment</string>
+    <string name="send_shoutout">Send Shoutout</string>
+</resources>

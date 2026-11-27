@@ -1,0 +1,6 @@
+{
+  "name": "NexusGG Hub",
+  "description": "Dark-themed gaming & tech creator hub with editable channel avatar, 5-100 EGP mobile wallet support, social channels, and featured videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
